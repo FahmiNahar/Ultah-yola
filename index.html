@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat datang!</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body {
+            background-color: white;
+        }
+        input {
+            display: block;
+            margin: 25px auto;
+            padding: 10px;
+            width: 90%;
+            border: 1px solid hotpink;
+            border-radius: 32px;
+            background-color: none;
+            transition: 0.3s;
+            box-sizing: border-box;
+            color: deeppink; 
+            font-weight: bold;
+        }
+        input::placeholder {
+            color: lightpink;
+        }
+        input:focus {
+            transform: scale(1.1);
+        }
+        h2 {
+            text-align: center;
+            color: hotpink;
+            margin-bottom: 10px;
+        }
+        button {
+            width: 90%;
+            display: flex;
+            justify-content: center;
+            margin: 50px auto;
+            padding: 13px;
+            border: 1px solid hotpink;
+            border-radius: 32px;
+            background-color: deeppink;
+            color: white;
+            transition: 0.3s;
+            box-sizing: border-box;
+            font-size: large;
+            font-weight: bold;
+        }
+        button:focus {
+            transform: scale(1.1);
+        }
+        form {
+            width: 80%;
+            margin: 40% auto;
+            padding: 10px;
+ 
+            animation-name: masuk;
+            animation-duration: 2s;
+        }
+        .error {
+            font-style: italic; 
+            color: purple;
+            text-align: center;
+            font-size: small;
+            margin-top: 10px;
+        }
+        font {
+            display:block ;
+            color: deeppink;
+            font-size: 25px;
+        }
+        @keyframes masuk {
+            0%{
+                margin-top: -100%;
+            }
+            100%{
+                margin-top: 40%;
+            }
+        }
+        .upper {
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+        .bottom {
+            width: 100%;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+        }
+
+    </style>
+</head>
+<body>
+
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" class="upper"><path fill="#ff1493" fill-opacity="1" d="M0,96L40,122.7C80,149,160,203,240,229.3C320,256,400,256,480,261.3C560,267,640,277,720,245.3C800,213,880,139,960,144C1040,149,1120,235,1200,245.3C1280,256,1360,192,1400,160L1440,128L1440,0L1400,0C1360,0,1280,0,1200,0C1120,0,1040,0,960,0C880,0,800,0,720,0C640,0,560,0,480,0C400,0,320,0,240,0C160,0,80,0,40,0L0,0Z"></path></svg>
+
+    <form onsubmit="return false;">
+
+        <h2>Welcomee <font>Olaaaaa</font></h2>
+
+        <input type="text" name="username" id="username" autocomplete="off" placeholder="username">
+        <input type="password" name="password" id="password" autocomplete="off" placeholder="password">
+
+        <button type="button" onclick="kirimdata()">Masuk</button>
+    </form>
+
+    <script src="./login.js"></script>
+
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" class="bottom"><path fill="#ff1493" fill-opacity="1" d="M0,96L34.3,101.3C68.6,107,137,117,206,117.3C274.3,117,343,107,411,138.7C480,171,549,245,617,250.7C685.7,256,754,192,823,181.3C891.4,171,960,213,1029,208C1097.1,203,1166,149,1234,112C1302.9,75,1371,53,1406,42.7L1440,32L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path></svg>
+
+</body>
+</html>
